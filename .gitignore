@@ -1,0 +1,7 @@
+MyCrudApp/bin/
+MyCrudApp/obj/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+build.log
+run.log
